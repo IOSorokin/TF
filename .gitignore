@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Credentials
+terraform.tfvars
+*.auto.tfvars
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
